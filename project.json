@@ -1,0 +1,25 @@
+{
+  "overview": "BrandGen is a business name brainstorming tool that generates unique, creative business names from keywords using multiple naming methods — prefix/suffix combinations, portmanteau blending, and modern tech vowel-dropping. Built for TIGOY.com entrepreneurs to quickly generate, save, and export name ideas.",
+  "features": [
+    "Multi-method naming engine (prefix/suffix, portmanteau blending, vowel-drop)",
+    "7 industry categories with contextual prefix/suffix libraries",
+    "Favorites workbench with localStorage persistence",
+    "Copy to clipboard with toast notification",
+    "Export favorites to TXT file",
+    "Filter results by Short/Long name length",
+    "Staggered Framer Motion animations on name cards",
+    "Advertisement banners with external image URLs",
+    "Navigation menu in top nav and footer",
+    "Sticky footer with copyright and nav links"
+  ],
+  "category": "productivity",
+  "tags": [
+    "business-tools",
+    "naming",
+    "branding",
+    "brainstorming",
+    "startup",
+    "entrepreneur"
+  ],
+  "last_updated": "2026-04-24T06:45:42.233Z"
+}

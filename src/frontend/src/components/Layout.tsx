@@ -103,16 +103,7 @@ export default function Layout({
             ))}
           </nav>
           <p className="text-center text-xs text-muted-foreground">
-            © {new Date().getFullYear()} TIGOY.com | BrandGen. All rights
-            reserved. Built with love using{" "}
-            <a
-              href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(typeof window !== "undefined" ? window.location.hostname : "")}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
-              caffeine.ai
-            </a>
+            © 2025 TIGOY.com | Huncity.com. All rights reserved.
           </p>
         </div>
       </footer>

@@ -26594,22 +26594,7 @@ function Layout({
           ))
         }
       ),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-center text-xs text-muted-foreground", children: [
-        "© ",
-        (/* @__PURE__ */ new Date()).getFullYear(),
-        " TIGOY.com | BrandGen. All rights reserved. Built with love using",
-        " ",
-        /* @__PURE__ */ jsxRuntimeExports.jsx(
-          "a",
-          {
-            href: `https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(typeof window !== "undefined" ? window.location.hostname : "")}`,
-            target: "_blank",
-            rel: "noopener noreferrer",
-            className: "text-primary hover:underline",
-            children: "caffeine.ai"
-          }
-        )
-      ] })
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-center text-xs text-muted-foreground", children: "© 2025 TIGOY.com | Huncity.com. All rights reserved." })
     ] }) })
   ] });
 }
